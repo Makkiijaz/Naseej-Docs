@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nassej — Privacy Policy</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="Nassej logo" />
+        <span id="brandLabel">Nassej</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" id="navSupport">Support</a>
+        <a href="privacy.html" class="active" id="navPrivacy">Privacy Policy</a>
+        <a href="terms.html" id="navTerms">Terms of Use</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" data-lang="en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" data-lang="ar" onclick="setLang('ar')">AR</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h1 id="pageTitle">PRIVACY POLICY</h1>
+      <p id="pageSubtitle">Nassej Digital B2B Clothing Marketplace</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="section-card" id="sectionsContainer"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="index.html" id="footerSupport">Support</a>
+      <a href="privacy.html" id="footerPrivacy">Privacy Policy</a>
+      <a href="terms.html" id="footerTerms">Terms of Use</a>
+    </div>
+    <p>&copy; 2026 Nassej</p>
+  </footer>
+
+  <script>
+    const uiText = {
+      en: { brand: "Nassej", support: "Support", privacy: "Privacy Policy", terms: "Terms of Use", title: "PRIVACY POLICY", subtitle: "Nassej Digital B2B Clothing Marketplace" },
+      fr: { brand: "Nassej", support: "Assistance", privacy: "Politique de confidentialité", terms: "Conditions d'utilisation", title: "POLITIQUE DE CONFIDENTIALITÉ", subtitle: "Place de marché numérique B2B Nassej" },
+      ar: { brand: "ناسج", support: "الدعم والمساعدة", privacy: "سياسة الخصوصية", terms: "شروط الاستخدام", title: "سياسة الخصوصية", subtitle: "منصة ناسج لتجارة الملابس بالجملة" }
+    };
+
+    const sections = {
+      en: [
+        { title: "Introduction", content: "This privacy policy describes the management of personal data by Nassej on the application. It applies to all information that you provide to us or that we collect during your navigation, in accordance with the Moroccan regulations in force on data protection. The objective of this policy is to inform users of the services offered on our site on the terms of collection, use and sharing of their personal data. Any modification or update of this policy will be communicated to you. To continue using Nassej's services, your explicit consent to the new version will be required." },
+        { title: "1. WHAT PERSONAL DATA IS COLLECTED?", content: "Nassej is responsible for the collection and management of your personal data, which includes any information relating to an identified or identifiable natural person, directly or indirectly. By using the application and its services, you agree that we collect information such as your name, first name, address and telephone number. You agree to provide accurate and up-to-date identification data, in accordance with the information requested, and not to transmit false statements or erroneous information. The application may also request access to your photo gallery in order to allow you to upload images. You have the option to refuse this access securely if you wish." },
+        { title: "2. WHO HAS ACCESS TO YOUR PERSONAL DATA?", content: "Your personal data is intended for persons duly authorized to process it within the company, in particular, and depending on the nature of the processing and the type of data, persons responsible for the sales department, customer service, marketing department, administrative department, logistics and IT department." },
+        { title: "3. SECURITY AND CONFIDENTIALITY", content: "The company undertakes to process your personal data in a lawful, fair, transparent, proportionate and relevant manner, in strict compliance with the stated purposes and for the duration necessary for the processing. Appropriate technical and organizational measures are put in place and regularly updated to guarantee the security and confidentiality of your information, in order to avoid any alteration, damage or unauthorized access.\n\nWe make reasonable efforts to protect your data against any misuse, loss or unauthorized access. We undertake to destroy personal information that is no longer necessary to retain. However, it is important to remember that the user remains solely responsible for the management and confidentiality of their authentication codes to access the online platforms." },
+        { title: "4. HOW DO WE USE THE DATA WE COLLECT?", content: "The Company may use Personal Data for the following purposes:\n• To provide and maintain our Service, including to monitor the usage of our Service.\n• To manage Your Account: to manage Your registration as a user of the Service.\n• To contact You: by telephone calls, SMS, WhatsApp, or push notifications.\n• To provide You with news, special offers and general information about other goods, services and events.\n• To manage Your requests and orders.\n• For data analysis, identifying usage trends, and improving our services." },
+        { title: "5. AFFILIATES", content: "We may share Your personal information in the following situations:\n• With Service Providers: to monitor and analyze the use of our Service.\n• For business transfers: in connection with any merger, sale of Company assets, financing, or acquisition.\n• With Affiliates and business partners: to offer You certain products, services or promotions.\n• With Your consent: for any other purpose with Your consent." },
+        { title: "6. YOUR CONSENT", content: "By using our App, registering an account or making a purchase, you hereby consent to our Privacy Policy and agree to its terms." },
+        { title: "7. CHILDREN'S PRIVACY", content: "Our Service does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from anyone under the age of 13. If You are a parent or guardian and You are aware that Your child has provided Us with Personal Data, please contact Us." },
+        { title: "8. RETENTION OF YOUR PERSONAL DATA", content: "The Company will retain Your Personal Data only for as long as necessary for the purposes set out in this Privacy Policy, to comply with legal obligations, resolve disputes, and enforce our agreements." },
+        { title: "9. DELETE YOUR PERSONAL DATA", content: "You can permanently delete your account inside the app under Profile → Delete Account, or contact us to request access, correction, or deletion of any personal information that you have provided to us." },
+        { title: "10. CHANGES TO OUR PRIVACY POLICY", content: "We may update Our Privacy Policy from time to time. We will notify You of any changes by posting the new Privacy Policy on this page." },
+        { title: "11. CONTACT US", content: "Feel free to contact us if you have any questions.\nEmail: naseej.supp@gmail.com\nPhone: +212 774708494" }
+      ],
+      fr: [
+        { title: "Introduction", content: "Cette politique de confidentialité décrit la gestion des données personnelles par Nassej sur l'application, conformément aux réglementations marocaines en vigueur sur la protection des données." },
+        { title: "1. QUELLES DONNÉES PERSONNELLES SONT COLLECTÉES ?", content: "Nassej collecte des informations telles que votre nom, ville/adresse et numéro de téléphone. L'application peut également demander l'accès à votre galerie photo afin de télécharger des images de produits ou de profil." },
+        { title: "2. QUI A ACCÈS À VOS DONNÉES PERSONNELLES ?", content: "Vos données sont destinées aux services dûment autorisés (commercial, service client, logistique, administration et informatique)." },
+        { title: "3. SÉCURITÉ ET CONFIDENTIALITÉ", content: "Des mesures techniques et organisationnelles appropriées sont mises en place pour garantir la sécurité et la confidentialité de vos informations." },
+        { title: "4. COMMENT UTILISONS-NOUS LES DONNÉES ?", content: "Vos données sont utilisées pour fournir et maintenir le service, gérer votre compte, traiter vos commandes, vous contacter (téléphone, WhatsApp, notifications) et améliorer nos services." },
+        { title: "5. SOCIÉTÉS AFFILIÉES", content: "Nous pouvons partager certaines informations avec nos prestataires techniques, partenaires logistiques ou avec votre consentement." },
+        { title: "6. VOTRE CONSENTEMENT", content: "En utilisant notre application, en créant un compte ou en passant commande, vous consentez à notre Politique de Confidentialité." },
+        { title: "7. CONFIDENTIALITÉ DES ENFANTS", content: "Notre service ne s'adresse pas aux personnes de moins de 13 ans." },
+        { title: "8. CONSERVATION DES DONNÉES", content: "Nous conservons vos données personnelles uniquement pendant la durée nécessaire aux finalités définies dans cette politique." },
+        { title: "9. SUPPRESSION DE VOS DONNÉES PERSONNELLES", content: "Vous pouvez supprimer définitivement votre compte directement dans l'application via Profil → Supprimer le compte, ou nous contacter pour demander la suppression de vos données." },
+        { title: "10. MODIFICATIONS", content: "Nous pouvons mettre à jour cette Politique de Confidentialité de temps à autre en la publiant sur cette page." },
+        { title: "11. CONTACTEZ-NOUS", content: "E-mail : naseej.supp@gmail.com\nTéléphone : +212 774708494" }
+      ],
+      ar: [
+        { title: "المقدمة", content: "تصف سياسة الخصوصية هذه إدارة البيانات الشخصية من قبل ناسج على التطبيق، وذلك وفقًا للوائح المغربية السارية بشأن حماية البيانات." },
+        { title: "١. ما هي البيانات الشخصية التي يتم جمعها؟", content: "تجمع ناسج معلومات مثل الاسم والمدينة ورقم الهاتف، وقد يطلب التطبيق الوصول إلى الكاميرا أو معرض الصور لرفع صور المنتجات أو الصورة الشخصية." },
+        { title: "٢. من له الحق في الوصول إلى بياناتك الشخصية؟", content: "تُخصص بياناتك الشخصية للأشخاص المخولين بمعالجتها داخل الشركة في أقسام المبيعات وخدمة العملاء واللوجستيات وتكنولوجيا المعلومات." },
+        { title: "٣. الأمان والسرية", content: "نتخذ تدابير تقنية وتنظيمية مناسبة لضمان أمان وسرية معلوماتك وحمايتها من أي وصول غير مصرح به." },
+        { title: "٤. كيف نستخدم البيانات التي نجمعها؟", content: "نستخدم البيانات لإدارة حسابك، وتنفيذ الطلبات، والتواصل معك عبر الهاتف أو واتساب أو الإشعارات، وتحسين خدماتنا." },
+        { title: "٥. الأطراف والخدمات المساندة", content: "قد نشارك البيانات اللازمة مع مزودي الخدمات التقنية واللوجستية أو بموافقتك لتقديم الخدمة." },
+        { title: "٦. موافقتك", content: "باستخدامك للتطبيق أو تسجيل حساب أو تقديم طلب، فإنك توافق على سياسة الخصوصية هذه." },
+        { title: "٧. خصوصية الأطفال", content: "لا تستهدف خدماتنا أي شخص يقل عمره عن 13 عامًا." },
+        { title: "٨. الاحتفاظ بالبيانات", content: "نحتفظ ببياناتك الشخصية فقط للمدة اللازمة للأغراض المحددة في هذه السياسة والامتثال للالتزامات القانونية." },
+        { title: "٩. حذف بياناتك الشخصية", content: "يمكنك حذف حسابك نهائيًا من داخل التطبيق عبر الملف الشخصي ← حذف الحساب، أو التواصل معنا لطلب حذف بياناتك." },
+        { title: "١٠. تحديثات السياسة", content: "قد نقوم بتحديث سياسة الخصوصية من حين لآخر ونشر النسخة المحدثة على هذه الصفحة." },
+        { title: "١١. اتصل بنا", content: "البريد الإلكتروني: naseej.supp@gmail.com\nالهاتف: +212 774708494" }
+      ]
+    };
+
+    function setLang(lang) {
+      if (!sections[lang]) lang = "en";
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      const ui = uiText[lang];
+      document.getElementById("brandLabel").textContent = ui.brand;
+      document.getElementById("navSupport").textContent = ui.support;
+      document.getElementById("navPrivacy").textContent = ui.privacy;
+      document.getElementById("navTerms").textContent = ui.terms;
+      document.getElementById("footerSupport").textContent = ui.support;
+      document.getElementById("footerPrivacy").textContent = ui.privacy;
+      document.getElementById("footerTerms").textContent = ui.terms;
+      document.getElementById("pageTitle").textContent = ui.title;
+      document.getElementById("pageSubtitle").textContent = ui.subtitle;
+
+      const container = document.getElementById("sectionsContainer");
+      container.innerHTML = "";
+      sections[lang].forEach((sec) => {
+        const div = document.createElement("div");
+        div.className = "doc-section";
+        const h3 = document.createElement("h3");
+        h3.textContent = sec.title;
+        const p = document.createElement("p");
+        p.textContent = sec.content;
+        div.appendChild(h3);
+        div.appendChild(p);
+        container.appendChild(div);
+      });
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+    }
+
+    const qLang = new URLSearchParams(window.location.search).get("lang");
+    setLang(qLang && sections[qLang] ? qLang : "en");
+  </script>
+</body>
+</html>

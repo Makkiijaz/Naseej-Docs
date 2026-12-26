@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nassej Support — Help Center</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="Nassej logo" />
+        <span data-i18n="brand">Nassej</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active" data-i18n="navSupport">Support</a>
+        <a href="privacy.html" data-i18n="navPrivacy">Privacy Policy</a>
+        <a href="terms.html" data-i18n="navTerms">Terms of Use</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" data-lang="en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" data-lang="ar" onclick="setLang('ar')">AR</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h1 data-i18n="heroTitle">Nassej Help &amp; Support</h1>
+      <p data-i18n="heroSubtitle">
+        Facilitating connections between clothing manufacturers, wholesalers, and retailers in Morocco. Contact our support team anytime if you need help using the app.
+      </p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="cards-grid">
+      <article class="card">
+        <div class="card-badge whatsapp">&#128172;</div>
+        <h2 data-i18n="waTitle">WhatsApp Support</h2>
+        <p data-i18n="waDesc">Chat directly with our support team on WhatsApp for order help, supplier onboarding, or account questions.</p>
+        <a class="btn whatsapp" href="https://wa.me/212774708494" target="_blank" rel="noopener" data-i18n="waBtn">Message on WhatsApp</a>
+      </article>
+
+      <article class="card">
+        <div class="card-badge">&#128222;</div>
+        <h2 data-i18n="callTitle">Phone Support</h2>
+        <p data-i18n="callDesc">Call us directly during business hours for quick assistance with orders, delivery, or verification.</p>
+        <a class="btn" href="tel:+212774708494">+212 774 708 494</a>
+      </article>
+
+      <article class="card">
+        <div class="card-badge">&#9993;</div>
+        <h2 data-i18n="emailTitle">Email Support</h2>
+        <p data-i18n="emailDesc">Send us an email to report a bug, request account assistance, or share feedback.</p>
+        <a class="btn" href="mailto:naseej.supp@gmail.com">naseej.supp@gmail.com</a>
+      </article>
+    </section>
+
+    <section class="section-card">
+      <h2 data-i18n="faqHeading">Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <h3 data-i18n="faq1Q">How do I sign in or register on Nassej?</h3>
+        <p data-i18n="faq1A">Choose whether you are registering as a Retailer or a Wholesaler, enter your full name, Moroccan phone number, and city, then verify your number with the 6-digit code sent to your WhatsApp.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3 data-i18n="faq2Q">How do wholesale orders and payments work?</h3>
+        <p data-i18n="faq2A">Retailers can browse men's, women's, and kids' apparel, select quantities meeting the supplier's minimum order quantity, and place orders through the basket. Our support team follows up to confirm stock, delivery details, and payment.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3 data-i18n="faq3Q">How can I delete my account and personal data?</h3>
+        <p data-i18n="faq3A">You can permanently delete your account directly inside the app by opening Profile &rarr; Delete Account. You may also contact us at naseej.supp@gmail.com or +212 774708494 for data deletion requests.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3 data-i18n="faq4Q">Which languages does Nassej support?</h3>
+        <p data-i18n="faq4A">Nassej is available in English, French, and Arabic. You can switch languages anytime from the Login screen or from Profile &rarr; Language.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="index.html" data-i18n="navSupport">Support</a>
+      <a href="privacy.html" data-i18n="navPrivacy">Privacy Policy</a>
+      <a href="terms.html" data-i18n="navTerms">Terms of Use</a>
+    </div>
+    <p>&copy; 2026 Nassej. <span data-i18n="rights">All rights reserved.</span></p>
+  </footer>
+
+  <script>
+    const translations = {
+      en: {
+        brand: "Nassej",
+        navSupport: "Support",
+        navPrivacy: "Privacy Policy",
+        navTerms: "Terms of Use",
+        heroTitle: "Nassej Help & Support",
+        heroSubtitle: "Facilitating connections between clothing manufacturers, wholesalers, and retailers in Morocco. Contact our support team anytime if you need help using the app.",
+        waTitle: "WhatsApp Support",
+        waDesc: "Chat directly with our support team on WhatsApp for order help, supplier onboarding, or account questions.",
+        waBtn: "Message on WhatsApp",
+        callTitle: "Phone Support",
+        callDesc: "Call us directly during business hours for quick assistance with orders, delivery, or verification.",
+        emailTitle: "Email Support",
+        emailDesc: "Send us an email to report a bug, request account assistance, or share feedback.",
+        faqHeading: "Frequently Asked Questions",
+        faq1Q: "How do I sign in or register on Nassej?",
+        faq1A: "Choose whether you are registering as a Retailer or a Wholesaler, enter your full name, Moroccan phone number, and city, then verify your number with the 6-digit code sent to your WhatsApp.",
+        faq2Q: "How do wholesale orders and payments work?",
+        faq2A: "Retailers can browse men's, women's, and kids' apparel, select quantities meeting the supplier's minimum order quantity, and place orders through the basket. Our support team follows up to confirm stock, delivery details, and payment.",
+        faq3Q: "How can I delete my account and personal data?",
+        faq3A: "You can permanently delete your account directly inside the app by opening Profile → Delete Account. You may also contact us at naseej.supp@gmail.com or +212 774708494 for data deletion requests.",
+        faq4Q: "Which languages does Nassej support?",
+        faq4A: "Nassej is available in English, French, and Arabic. You can switch languages anytime from the Login screen or from Profile → Language.",
+        rights: "All rights reserved."
+      },
+      fr: {
+        brand: "Nassej",
+        navSupport: "Assistance",
+        navPrivacy: "Politique de confidentialité",
+        navTerms: "Conditions d'utilisation",
+        heroTitle: "Centre d'aide et d'assistance Nassej",
+        heroSubtitle: "Le plus grand réseau reliant les usines de confection, les grossistes et les détaillants au Maroc. Contactez notre équipe à tout moment si vous avez besoin d'aide.",
+        waTitle: "Support WhatsApp",
+        waDesc: "Discutez directement avec notre équipe sur WhatsApp pour toute question sur vos commandes, votre boutique ou votre compte.",
+        waBtn: "Contacter sur WhatsApp",
+        callTitle: "Support Téléphonique",
+        callDesc: "Appelez-nous directement pour une assistance rapide concernant vos commandes, livraisons ou vérifications.",
+        emailTitle: "Support par E-mail",
+        emailDesc: "Envoyez-nous un e-mail pour signaler un problème, demander de l'aide ou proposer une amélioration.",
+        faqHeading: "Questions Fréquentes",
+        faq1Q: "Comment se connecter ou s'inscrire sur Nassej ?",
+        faq1A: "Choisissez votre profil (Détaillant ou Grossiste), saisissez votre nom complet, votre numéro de téléphone marocain et votre ville, puis vérifiez votre numéro avec le code à 6 chiffres envoyé sur WhatsApp.",
+        faq2Q: "Comment fonctionnent les commandes en gros et les paiements ?",
+        faq2A: "Les détaillants peuvent parcourir les collections homme, femme et enfant, sélectionner une quantité supérieure ou égale au minimum requis et valider leur panier. Notre équipe confirme ensuite le stock, la livraison et le paiement.",
+        faq3Q: "Comment supprimer mon compte et mes données personnelles ?",
+        faq3A: "Vous pouvez supprimer définitivement votre compte directement depuis l'application via Profil → Supprimer le compte. Vous pouvez également nous contacter à naseej.supp@gmail.com ou au +212 774708494.",
+        faq4Q: "Quelles langues sont disponibles dans Nassej ?",
+        faq4A: "Nassej est disponible en français, arabe et anglais. Vous pouvez changer de langue depuis l'écran de connexion ou depuis Profil → Langue.",
+        rights: "Tous droits réservés."
+      },
+      ar: {
+        brand: "ناسج",
+        navSupport: "الدعم والمساعدة",
+        navPrivacy: "سياسة الخصوصية",
+        navTerms: "شروط الاستخدام",
+        heroTitle: "مركز الدعم والمساعدة — ناسج",
+        heroSubtitle: "أكبر شبكة تربط مصانع الملابس وتجار الجملة وتجار التجزئة في المغرب. تواصل معنا في أي وقت إذا احتجت إلى مساعدة في استخدام التطبيق.",
+        waTitle: "الدعم عبر واتساب",
+        waDesc: "تواصل مباشرة مع فريق الدعم عبر واتساب للاستفسار حول الطلبات أو حساب المورد أو أي مساعدة تقنية.",
+        waBtn: "مراسلة عبر واتساب",
+        callTitle: "الدعم الهاتفي",
+        callDesc: "اتصل بنا مباشرة للحصول على مساعدة سريعة بخصوص الطلبات أو التوصيل أو التحقق من الحساب.",
+        emailTitle: "البريد الإلكتروني",
+        emailDesc: "أرسل لنا بريداً إلكترونياً للإبلاغ عن خطأ أو طلب مساعدة أو مشاركة ملاحظاتك.",
+        faqHeading: "الأسئلة الشائعة",
+        faq1Q: "كيف يمكنني تسجيل الدخول أو إنشاء حساب في ناسج؟",
+        faq1A: "اختر نوع الحساب (تاجر تجزئة أو تاجر جملة)، ثم أدخل الاسم الكامل ورقم الهاتف المغربي والمدينة، وبعدها أدخل رمز التحقق المكون من 6 أرقام المرسل إلى واتساب.",
+        faq2Q: "كيف تتم طلبات الجملة والدفع؟",
+        faq2A: "يمكن لتجار التجزئة تصفح ملابس الرجال والنساء والأطفال، واختيار الكمية التي تستوفي الحد الأدنى للطلب، وإرسال الطلب من السلة. يتواصل فريق الدعم لتأكيد التوفر والتوصيل والدفع.",
+        faq3Q: "كيف يمكنني حذف حسابي وبياناتي الشخصية؟",
+        faq3A: "يمكنك حذف حسابك نهائياً من داخل التطبيق عبر الملف الشخصي ← حذف الحساب، أو التواصل معنا عبر naseej.supp@gmail.com أو +212 774708494.",
+        faq4Q: "ما هي اللغات المدعومة في تطبيق ناسج؟",
+        faq4A: "يدعم التطبيق العربية والفرنسية والإنجليزية، ويمكنك تغيير اللغة في أي وقت من شاشة تسجيل الدخول أو من الملف الشخصي ← اللغة.",
+        rights: "جميع الحقوق محفوظة."
+      }
+    };
+
+    function setLang(lang) {
+      if (!translations[lang]) lang = "en";
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      const dict = translations[lang];
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+      const url = new URL(window.location.href);
+      url.searchParams.set("lang", lang);
+      window.history.replaceState({}, "", url.toString());
+    }
+
+    (function init() {
+      const params = new URLSearchParams(window.location.search);
+      const qLang = params.get("lang");
+      if (qLang && translations[qLang]) {
+        setLang(qLang);
+      }
+    })();
+  </script>
+</body>
+</html>

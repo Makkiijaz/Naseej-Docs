@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nassej — Terms of Use</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="Nassej logo" />
+        <span id="brandLabel">Nassej</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" id="navSupport">Support</a>
+        <a href="privacy.html" id="navPrivacy">Privacy Policy</a>
+        <a href="terms.html" class="active" id="navTerms">Terms of Use</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" data-lang="en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" data-lang="ar" onclick="setLang('ar')">AR</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h1 id="pageTitle">Terms of Use</h1>
+      <p id="pageSubtitle">Nassej Digital B2B Clothing Marketplace</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="section-card" id="sectionsContainer"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="index.html" id="footerSupport">Support</a>
+      <a href="privacy.html" id="footerPrivacy">Privacy Policy</a>
+      <a href="terms.html" id="footerTerms">Terms of Use</a>
+    </div>
+    <p>&copy; 2026 Nassej</p>
+  </footer>
+
+  <script>
+    const uiText = {
+      en: { brand: "Nassej", support: "Support", privacy: "Privacy Policy", terms: "Terms of Use", title: "Terms of Use", subtitle: "Nassej Digital B2B Clothing Marketplace" },
+      fr: { brand: "Nassej", support: "Assistance", privacy: "Politique de confidentialité", terms: "Conditions d'utilisation", title: "Conditions d'utilisation", subtitle: "Place de marché numérique B2B Nassej" },
+      ar: { brand: "ناسج", support: "الدعم والمساعدة", privacy: "سياسة الخصوصية", terms: "شروط الاستخدام", title: "شروط الاستخدام", subtitle: "منصة ناسج لتجارة الملابس بالجملة" }
+    };
+
+    const sections = {
+      en: [
+        { title: "Introduction", content: "Welcome to Nassej, the digital marketplace connecting wholesale sellers and retailers in the clothing industry. By registering or using our platform, you agree to these Terms of Use." },
+        { title: "1. General Terms", content: "The platform is intended for wholesale sellers and retailers in the clothing industry. Users must comply with all applicable laws and regulations." },
+        { title: "2. Registration & Access", content: "Users register using their name, phone number, and city, verified via WhatsApp OTP. Users are responsible for keeping their verification codes confidential." },
+        { title: "3. Orders & Delivery", content: "Orders are placed through the basket and confirmed by our support team with both retailer and supplier. Delivery typically takes 1–3 business days after confirmation." },
+        { title: "4. Returns & Dispute Resolution", content: "Issues or defective products must be reported within 48 hours of delivery through our support team, who mediate fairly between retailer and supplier." },
+        { title: "5. Account Termination & Deletion", content: "Users may delete their account at any time inside the app (Profile → Delete Account) or by contacting support. The platform reserves the right to suspend accounts involved in fraud or violations." },
+        { title: "6. Support & Contact", content: "Email: naseej.supp@gmail.com\nPhone: +212 774708494" }
+      ],
+      fr: [
+        { title: "Introduction", content: "Bienvenue sur Nassej, la place de marché numérique reliant grossistes et détaillants dans le secteur de l'habillement. En utilisant la plateforme, vous acceptez ces Conditions d'utilisation." },
+        { title: "1. Conditions Générales", content: "La plateforme est destinée aux grossistes et détaillants du secteur de l'habillement. Les utilisateurs doivent respecter la législation en vigueur." },
+        { title: "2. Inscription et Accès", content: "L'inscription s'effectue avec le nom, le numéro de téléphone et la ville, vérifiés par code OTP WhatsApp." },
+        { title: "3. Commandes et Livraison", content: "Les commandes sont validées via le panier puis confirmées par notre équipe support. La livraison s'effectue généralement sous 1 à 3 jours ouvrés." },
+        { title: "4. Retours et Litiges", content: "Tout problème doit être signalé dans les 48 heures suivant la livraison auprès de notre support." },
+        { title: "5. Suppression du Compte", content: "L'utilisateur peut supprimer son compte à tout moment depuis Profil → Supprimer le compte ou via le support." },
+        { title: "6. Support et Contact", content: "E-mail : naseej.supp@gmail.com\nTéléphone : +212 774708494" }
+      ],
+      ar: [
+        { title: "المقدمة", content: "مرحباً بك في ناسج، السوق الرقمي الذي يربط بائعي الجملة وتجار التجزئة في صناعة الملابس. باستخدامك للمنصة فإنك توافق على شروط الاستخدام هذه." },
+        { title: "١. الشروط العامة", content: "المنصة مخصصة لبائعي الجملة وتجار التجزئة في قطاع الملابس، ويجب على المستخدمين الالتزام بجميع القوانين المعمول بها." },
+        { title: "٢. التسجيل والوصول", content: "يتم التسجيل بالاسم ورقم الهاتف والمدينة مع التحقق عبر رمز OTP على واتساب." },
+        { title: "٣. الطلبات والتوصيل", content: "تُرسل الطلبات عبر السلة ويؤكد فريق الدعم التفاصيل مع المورد والتاجر، ويتم التوصيل عادة خلال ١ إلى ٣ أيام عمل." },
+        { title: "٤. المرتجعات وحل النزاعات", content: "يجب الإبلاغ عن أي مشكلة خلال ٤٨ ساعة من الاستلام عبر فريق الدعم." },
+        { title: "٥. إنهاء وحذف الحساب", content: "يمكن للمستخدم حذف حسابه في أي وقت من داخل التطبيق عبر الملف الشخصي ← حذف الحساب أو بالتواصل مع الدعم." },
+        { title: "٦. الدعم والتواصل", content: "البريد الإلكتروني: naseej.supp@gmail.com\nالهاتف: +212 774708494" }
+      ]
+    };
+
+    function setLang(lang) {
+      if (!sections[lang]) lang = "en";
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      const ui = uiText[lang];
+      document.getElementById("brandLabel").textContent = ui.brand;
+      document.getElementById("navSupport").textContent = ui.support;
+      document.getElementById("navPrivacy").textContent = ui.privacy;
+      document.getElementById("navTerms").textContent = ui.terms;
+      document.getElementById("footerSupport").textContent = ui.support;
+      document.getElementById("footerPrivacy").textContent = ui.privacy;
+      document.getElementById("footerTerms").textContent = ui.terms;
+      document.getElementById("pageTitle").textContent = ui.title;
+      document.getElementById("pageSubtitle").textContent = ui.subtitle;
+
+      const container = document.getElementById("sectionsContainer");
+      container.innerHTML = "";
+      sections[lang].forEach((sec) => {
+        const div = document.createElement("div");
+        div.className = "doc-section";
+        const h3 = document.createElement("h3");
+        h3.textContent = sec.title;
+        const p = document.createElement("p");
+        p.textContent = sec.content;
+        div.appendChild(h3);
+        div.appendChild(p);
+        container.appendChild(div);
+      });
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+    }
+
+    const qLang = new URLSearchParams(window.location.search).get("lang");
+    setLang(qLang && sections[qLang] ? qLang : "en");
+  </script>
+</body>
+</html>
